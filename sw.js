@@ -1,5 +1,5 @@
-const CACHE = 'ironlog-e336135c76b7';
-const FILES = ["./","./assets/index-C-bYCBbR.css","./assets/index-Dyyhf9pF.js","./icon-192.png","./icon-512.png","./index.html","./manifest.webmanifest"];
+const CACHE = 'ironlog-929a6ab065e5';
+const FILES = ["./","./assets/index-dLhPxsNw.css","./assets/index-kvDwy6sf.js","./icon-192.png","./icon-512.png","./index.html","./manifest.webmanifest"];
 self.addEventListener('install', e => { e.waitUntil(caches.open(CACHE).then(c => c.addAll(FILES)).then(() => self.skipWaiting())); });
 self.addEventListener('activate', e => { e.waitUntil(caches.keys().then(keys => Promise.all(keys.filter(k => k.startsWith('ironlog-') && k !== CACHE).map(k => caches.delete(k)))).then(() => self.clients.claim())); });
 self.addEventListener('fetch', e => {
